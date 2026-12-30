@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#103e35"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'"><title>한 올 · ChinPinch</title><link rel=icon href="icon.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:#092f29;color:#fff9ea;font:16px system-ui,sans-serif;display:grid;place-items:center;user-select:none;-webkit-user-select:none}
+main{position:relative;overflow:hidden;width:min(100vw,520px);height:100vh;height:100dvh;background:radial-gradient(ellipse at 80% 30%,#296954,#103e35 64%);padding:max(15px,env(safe-area-inset-top)) 5% max(16px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;width:100%;gap:8px}header strong{font:bold italic 24px Georgia;letter-spacing:-1px;margin-right:auto}
+button{border:none;background:#ffffff16;color:inherit;border-radius:40px;font:600 14px system-ui;padding:12px 16px;cursor:pointer}button:active{transform:scale(.95)}button:focus-visible{outline:3px solid #fbba72}
+#stage{width:min(100%,48vh);aspect-ratio:1;flex-shrink:0;position:relative;border-radius:50%;box-shadow:0 0 0 5px #acedd740,0 0 0 6px #acedd78a,0 20px 46px #001c1877;touch-action:none;cursor:grab}
+canvas{width:100%;height:100%;border-radius:50%;display:block;touch-action:none}h1{font-size:clamp(22px,4vh,34px);letter-spacing:-1px;margin:4px 0}p{margin:5px 0;color:#c8e3d6;line-height:1.4;font-size:14px}small{color:#adf0c9;letter-spacing:2px;font:bold 12px monospace}
+#cta{background:#c2ffcb;color:#103e35;width:100%;font-size:18px;padding:16px}
+footer{justify-content:center}footer button{font-size:13px;padding:10px 14px}#bar{height:7px;width:80%;border-radius:8px;background:#ffffff24;overflow:hidden}#fill{height:100%;background:#b9ffcb;transition:width .08s}#message{min-height:66px}#top{position:absolute;top:6%;left:50%;transform:translateX(-50%);background:#241911bc;padding:7px 15px;border-radius:25px;font:bold 14px system-ui;white-space:nowrap;pointer-events:none}
+aside{position:absolute;inset:0;background:#103e35;z-index:3;padding:12% 8%;overflow:auto;text-align:left;user-select:text}aside p{margin:18px 0}aside button{float:right} [hidden]{display:none!important}@media(max-height:640px){#stage{width:min(100%,40vh)}h1{font-size:20px}button,#cta{padding:9px 12px}main{padding-block:7px}#message{min-height:50px}p{font-size:12px}}@media(min-width:520px){main{padding-inline:28px}}@media(orientation:landscape) and (max-height:510px){main{min-height:550px}}
+</style>
+<main><header><strong>ChinPinch</strong><button id=lang>EN</button><button id=help aria-label="Help">?</button></header>
+<small id=counter></small><div id=stage><canvas width=900 height=900></canvas><div id=top></div></div>
+<div id=message aria-live=polite><h1 id=title></h1><p id=desc></p></div><div id=bar hidden><div id=fill></div></div>
+<button id=cta></button><footer><button id=vib></button><button id=kind></button><button id=home></button></footer>
+<aside id=about hidden><button id=close>✕</button><h1>ChinPinch</h1><div id=policy></div></aside></main><script src="game.js"></script></html>

@@ -1,1 +1,1 @@
-# chinpinch-play
+# ChinPinch\n\nPlay the five-strand touch game in your browser.
